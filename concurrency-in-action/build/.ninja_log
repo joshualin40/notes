@@ -1,0 +1,13 @@
+# ninja log v7
+1	480	1794171994710066584	external/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o	d7e5618b00965fa6
+2	565	1794171994710395873	external/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o	58d38dbbf287ced1
+1	815	1794171994709702045	external/googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o	4c74e2321822c9ec
+1	1188	1794171994709357173	external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o	c311607fbf085351
+4	54	1794172040970347128	lib/libgtest.a	de3f778638602956
+55	91	1794172041020790239	lib/libgtest_main.a	f9695a7b0a8a919c
+54	94	1794172041020558282	lib/libgmock.a	9c7972243e49a5d3
+94	129	1794172041060334808	lib/libgmock_main.a	6b7ba2c68d1ec2a3
+4	514	1794174645522185208	CMakeFiles/concurrency-in-action.dir/3-sharing-data-between-threads.cpp.o	8f99742fd900e7a4
+514	779	1794174646295972738	concurrency-in-action	9c9ba220e9a61e1e
+514	779	1794174646295972738	concurrency-in-action[1]_tests.cmake	9c9ba220e9a61e1e
+514	779	1794174646295972738	/Users/joshua/Projects/Phillip/concurrency-in-action/build/concurrency-in-action[1]_tests.cmake	9c9ba220e9a61e1e

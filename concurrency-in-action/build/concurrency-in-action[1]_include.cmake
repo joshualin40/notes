@@ -1,0 +1,5 @@
+if(EXISTS "/Users/joshua/Projects/Phillip/concurrency-in-action/build/concurrency-in-action[1]_tests.cmake")
+  include("/Users/joshua/Projects/Phillip/concurrency-in-action/build/concurrency-in-action[1]_tests.cmake")
+else()
+  add_test(concurrency-in-action_NOT_BUILT concurrency-in-action_NOT_BUILT)
+endif()

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/joshua/Projects/Phillip/concurrency-in-action/build/cmake_install.cmake",
+		"/Users/joshua/Projects/Phillip/concurrency-in-action/build/external/googletest/cmake_install.cmake",
+		"/Users/joshua/Projects/Phillip/concurrency-in-action/build/external/googletest/googlemock/cmake_install.cmake",
+		"/Users/joshua/Projects/Phillip/concurrency-in-action/build/external/googletest/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
