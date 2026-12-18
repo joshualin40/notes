@@ -1,0 +1,2 @@
+mkdocs serve, then open http://127.0.0.1:8000 in Safari. It reloads the page
+ live whenever you save a note, so it's the best option while you're writing.
