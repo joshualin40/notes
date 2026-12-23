@@ -1,4 +1,10 @@
-Process: a running program. 
+Process: a abstraction of a running program. consists of: 
+- its own address space
+- one or more threads
+- associated resources, including: open files, sockets, attributes
+
+Sequential process: one thread
+Concurrent process: multiple threads
 
 Shells have several API’s for managing processes:
 
